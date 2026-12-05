@@ -1,0 +1,7 @@
+From: PayPal Support <support@paypa1-billing.example>
+To: student@example.org
+Subject: Final notice
+Authentication-Results: mx.example.org; spf=softfail; dkim=pass; dmarc=none
+Content-Type: text/plain; charset=utf-8
+
+Final notice. Confirm your identity: https://bit.ly/3xyz and https://xn--pypal-4ve.example/verify
