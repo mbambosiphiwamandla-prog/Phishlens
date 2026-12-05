@@ -1,0 +1,19 @@
+From: "ABSA Security" <alerts@absa-secure-login.example>
+Reply-To: helpdesk@mailbox-collector.example
+To: student@example.org
+Subject: Action required: account suspended
+Authentication-Results: mx.example.org; spf=fail; dkim=none; dmarc=fail
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="b1"
+
+--b1
+Content-Type: text/html; charset=utf-8
+
+<p>Your account suspended. Verify your account immediately within 24 hours.</p>
+<a href="http://198.51.100.7/login">www.absa.co.za</a>
+--b1
+Content-Type: application/octet-stream; name="statement.pdf.exe"
+Content-Disposition: attachment; filename="statement.pdf.exe"
+
+MZ
+--b1--
