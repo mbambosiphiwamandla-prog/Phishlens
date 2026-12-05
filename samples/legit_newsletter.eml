@@ -1,0 +1,7 @@
+From: LinkedIn <news@linkedin.com>
+To: student@example.org
+Subject: Your weekly jobs digest
+Authentication-Results: mx.example.org; spf=pass; dkim=pass; dmarc=pass
+Content-Type: text/html; charset=utf-8
+
+<p>New roles for you.</p><a href="https://www.linkedin.com/jobs">linkedin.com/jobs</a>
